@@ -14,6 +14,7 @@
 
 ## 4:3 video:
 * 25080-super-mario-bros
+* 17139-rise-of-the-triad-dark-war
 
 ## 16:9 (normal widescreen) video:
 * 54491-quake
