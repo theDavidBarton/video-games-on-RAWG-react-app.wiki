@@ -13,8 +13,12 @@
 ## 4:3 video:
 * 25080-super-mario-bros
 
+## 16:9 (normal widescreen) video:
+* 54491-quake
+
 ## multiple developer team roles:
 * 25080-super-mario-bros
+* 54491-quake
 
 ## Archive.org true:
 * 54491-quake
