@@ -9,6 +9,7 @@
 ## Short review:
 * 25080-super-mario-bros
 * 54491-quake
+* 25100-ice-climber
 
 ## 4:3 video:
 * 25080-super-mario-bros
