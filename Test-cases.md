@@ -1,10 +1,11 @@
 # videogame
 
-## No tags present: 
+## No tags: 
 * 398423-gothic-playable-teaser
 
 ## No reviews:
 * 398423-gothic-playable-teaser
+* 51325-the-last-of-us-part-2
 
 ## Short review:
 * 25080-super-mario-bros
