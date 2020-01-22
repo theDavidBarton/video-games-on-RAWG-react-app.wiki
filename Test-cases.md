@@ -10,6 +10,9 @@
 * 398423-gothic-playable-teaser
 * 51325-the-last-of-us-part-2
 
+## No creators:
+* 398423-gothic-playable-teaser
+
 ## Short review:
 * 25080-super-mario-bros
 * 54491-quake
