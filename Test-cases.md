@@ -28,6 +28,11 @@
 * 25080-super-mario-bros
 * 54491-quake
 
+## OneyPlays:
+* 52827-crash-bandicoot-2
+* 244869-visage
+* 31476-harry-potter-and-the-chamber-of-secrets
+
 ## Archive.org true:
 * 54491-quake
 * 17139-rise-of-the-triad-dark-war
