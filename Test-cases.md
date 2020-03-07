@@ -39,3 +39,6 @@
 ## Archive.org true:
 * 54491-quake
 * 17139-rise-of-the-triad-dark-war
+
+## Archive.org and OldGameShelf available:
+* 29787-maniac-mansion
