@@ -42,3 +42,6 @@
 
 ## Archive.org and OldGameShelf available:
 * 29787-maniac-mansion
+
+## NES=true but response slug is undefined
+* 53239-disneys-aladdin-1993
