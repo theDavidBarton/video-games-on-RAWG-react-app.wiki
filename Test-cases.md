@@ -43,5 +43,8 @@
 ## Archive.org and OldGameShelf available:
 * 29787-maniac-mansion
 
+## Archive.org, OldGameShelf and SnesNow is also available(!):
+* 53349-jurassic-park
+
 ## NES=true but response slug is undefined
 * 53239-disneys-aladdin-1993
